@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 50px;
+}
+
+.app {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 25px;
+    font-size: 2rem;
+}
+
+input {
+    width: calc(100% - 100px);
+    /* Adjusting width to accommodate the button */
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    margin-right: 10px;
+    box-sizing: border-box;
+    /* Ensures padding doesn't affect the total width */
+    transition: border-color 0.3s ease;
+    background-color: white;
+    color: #007bff;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+input:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+.button {
+    padding: 12px 20px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #0056b3;
+}
+
+.to-do-containet {
+    margin-top: 25px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+}
+
+li {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 1.1rem;
+    color: #555;
+    word-wrap: break-word;
+    /* Prevents long words from overflowing */
+}
+
+.to-do-containet ul li {
+    width: 170px;
+    overflow-wrap: break-word;
+    cursor: pointer;
+}
+
+.done {
+    text-decoration: line-through;
+    text-decoration-color: #007bff;
+}
+
+.dd {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ddd {
+    cursor: pointer;
+}
